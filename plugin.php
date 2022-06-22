@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Audio Player Block
  * Description: Listen Music on Web.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -15,7 +15,7 @@ if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
 define( 'BPMP_PLUGIN_DIR', plugin_dir_url( __FILE__ ));
-define( 'BPMP_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.0' );
+define( 'BPMP_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.1' );
 
 // Block Directory
 class BPMPBlockDirectory{
