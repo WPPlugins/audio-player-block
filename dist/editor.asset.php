@@ -1,5 +1,5 @@
 <?php
 return [
-    'dependencies' => [ 'wp-blob', 'wp-block-editor', 'wp-blocks', 'wp-components', 'wp-compose', 'wp-data', 'wp-element', 'wp-html-entities', 'wp-i18n', 'wp-rich-text' ],
-    'version' => 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.0'
+	'dependencies' => [ 'wp-element', 'wp-data', 'wp-blocks', 'wp-block-editor', 'wp-i18n', 'wp-components' ],
+	'version' => BPMP_PLUGIN_VERSION
 ];
