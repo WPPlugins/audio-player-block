@@ -1,15 +1,15 @@
 === Audio Player Block - audio player gutenberg block plugin  ===
-Contributors: abuhayat, charlescormier
+Contributors: bplugins, abuhayat, charlescormier, freemius
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, audio player block, mp3 player, Gutenberg block
-Requires at least: 5.3+
-Tested up to: 6.3.1
-Stable tag: 1.0.9
+Requires at least: 6.2+
+Tested up to: 6.6.1
+Stable tag: 1.1.0
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-A block for embedding a beautiful audio player. 
+A block for embedding a beautiful audio player.
 
 == Description ==
 
@@ -33,15 +33,15 @@ A block for embedding a beautiful audio player on the WordPress website. It supp
 
 
 = Feedback =
-- Liked this plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
+- Did you like this plugin? Dislike it? Do you have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
 
-= ⭐ Check out the Parent Plugin of this plugin- =
+### ⭐ Check out the Parent Plugin of this plugin-
 
-🔥 **[b Blocks](https://bblockswp.com/)** – Best gutenberg blocks collections for WordPress.
+🔥 **[B Blocks](https://bblockswp.com)** – Best gutenberg blocks collections for WordPress.
 
 
-= ⭐ Check out our other WordPress Plugins- =
+### ⭐ Check out our other WordPress Plugins-
 
 🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – Best audio player plugin for WordPress.
 
@@ -49,9 +49,11 @@ A block for embedding a beautiful audio player on the WordPress website. It supp
 
 🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
 
-🔥 **[StreamCast](https://bplugins.com/products/streamcast-radio-player)** – A fully-featured Radio Player Plugin for WordPress.
+🔥 **[Document Embedder](https://bplugins.com/products/document-embedder)** – Best WordPress Document Embedder Plugin.
 
 🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
+
+🔥 **[Advanced Post Block](https://bplugins.com/products/advanced-post-block)** – Best Post Display Plugin for WordPress.
 
 
 == Installation ==
@@ -103,6 +105,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.0 - 30 Sep, 2023 =
+* Stop at the end of the album
+
 = 1.0.9 =
 * Fix the icon visible issue
 
@@ -139,6 +144,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.1.0 - 30 Sep, 2023 =
+* Stop at the end of the album
 
 = 1.0.9 =
 * Fix the icon visible issue
