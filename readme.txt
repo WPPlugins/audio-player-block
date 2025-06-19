@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, audio player block, mp3 player, Gutenberg block
 Requires at least: 6.2+
 Tested up to: 6.7.1
-Stable tag: 1.3.3
+Stable tag: 1.3.4
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -41,7 +41,7 @@ A block for embedding a beautiful audio player on the WordPress website. It supp
 - **Thumb Width, Radius, Outline & Shadow**: Adjust the width, radius, outline & shadow of the seek range slider thumb.
 - **Wave Normal & Light Color**: Set the base color & light of the audio waveform.
 - **Playlist Border & Radius**: Customize the border and corner radius of the playlist displayed below the lite audio player.
-- **Shortcode Functionality**: Add this block anywhere with shortcode.
+- **Shortcode Functionality**: Add this block anywhere with shortcode
 
 
 = How to use =
@@ -130,6 +130,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog == 
+
+= 1.3.4 - 2 June, 2025 =
+* input range and track issue solved
 
 = 1.3.3 - 20 May, 2025 =
 * Optimize dashboard layout and change cover photo some layouts
