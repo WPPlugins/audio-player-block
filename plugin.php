@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Audio Player Block
  * Description: Listen Music on the Web.
- * Version: 1.4.0
+ * Version: 1.4.1
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3
@@ -23,7 +23,7 @@ if ( function_exists( 'bpmp_fs' ) ) {
         }
     } );
 } else {
-    define( 'BPMP_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.4.0' ) );
+    define( 'BPMP_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.4.1' ) );
     define( 'BPMP_DIR_URL', plugin_dir_url( __FILE__ ) );
     define( 'BPMP_DIR_PATH', plugin_dir_path( __FILE__ ) );
     define( 'BPMP_HAS_PRO', file_exists( dirname( __FILE__ ) . '/freemius/start.php' ) );
@@ -229,12 +229,6 @@ if ( function_exists( 'bpmp_fs' ) ) {
                 global $typenow;
                 if ( 'audio_player_block' === $typenow ) {
                     wp_enqueue_script(
-                        'fs',
-                        BPMP_DIR_URL . 'assets/js/fs.js',
-                        [],
-                        '1'
-                    );
-                    wp_enqueue_script(
                         'admin-post-js',
                         BPMP_DIR_URL . 'build/admin-post.js',
                         [],
@@ -251,7 +245,7 @@ if ( function_exists( 'bpmp_fs' ) ) {
                         wp_enqueue_script(
                             'bpl-admin-dashboard-js',
                             BPMP_DIR_URL . 'build/admin-dashboard.js',
-                            ['react', 'react-dom'],
+                            ['react', 'react-dom', 'react-jsx-runtime'],
                             BPMP_VERSION,
                             true
                         );
