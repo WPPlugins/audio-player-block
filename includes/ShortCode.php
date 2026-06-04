@@ -2,6 +2,10 @@
 
 namespace BPMP;
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 class Shortcode {
     function __construct() {
         add_shortcode('audio_player', [$this, 'bpmp_audio_player_block_shortcode']);
@@ -10,12 +14,7 @@ class Shortcode {
     function bpmp_audio_player_block_shortcode($atts){
 				
         if (!isset($atts['id'])) {
-            $attr_string = '';
-            foreach ($atts as $key => $value) {
-                $attr_string .= $key . '="' . esc_attr($value) . '" ';
-            }
-            $shortcode = '[bypass_audio_player ' . trim($attr_string) . ']';
-            return do_shortcode($shortcode);
+            return esc_html__( 'Error: Missing Audio Player ID.', 'audio-player-block' );
         }
 
         $post_id = $atts['id'];
@@ -54,6 +53,9 @@ class Shortcode {
 
     function displayContent( $post ){
         $blocks = parse_blocks( $post->post_content );
-        return render_block( $blocks[0] );
+        if ( ! empty( $blocks ) && isset( $blocks[0] ) ) {
+            return render_block( $blocks[0] );
+        }
+        return '';
     }
 }

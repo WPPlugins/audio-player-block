@@ -12,7 +12,7 @@ msgstr ""
 "POT-Creation-Date: 2023-09-30T10:59:52+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.6.0\n"
-"X-Domain: mp3player-block\n"
+"X-Domain: audio-player-block\n"
 
 #. Plugin Name of the plugin
 msgid "Audio Player Block"
